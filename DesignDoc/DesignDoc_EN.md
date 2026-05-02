@@ -10,70 +10,71 @@ ClearLedger should feel:
 - precise
 - modern
 - trustworthy
-- minimal but premium
+- minimal yet premium
 
-The product is built for people working with financial data and repetitive accounting operations.
-The interface must reduce cognitive load and create confidence in the output.
+The product is built for working with financial data and repetitive accounting workflows.
 
-The experience should feel closer to:
+The interface should reduce cognitive load and create confidence in the output.
+
+The experience should be closer to:
 - professional financial software
-- modern AI tooling
-- minimal operating systems
+- modern AI tools
+- minimalistic operating systems
 
-NOT:
-- flashy startup dashboards
-- crypto-style interfaces
-- noisy SaaS UI
-- over-gamified experiences
+It should NOT feel like:
+- a flashy startup dashboard
+- crypto-style UI
+- noisy SaaS interfaces
+- gamified products
 
 ---
 
-## 2. Design Inspiration
+## 2. Design References
 
-### Primary Reference
+### Primary Inspiration
 
-ClearLedger borrows visual direction and interface philosophy from:
+ClearLedger is inspired by the visual direction and interface philosophy of:
 
-- BioTx.ai (state as of May 2, 2026)
+- BioTx.ai (as of May 2, 2026)
 
-Important clarification:
-- ClearLedger does NOT copy the BioTx.ai interface directly.
-- The project only adopts:
+Important:
+- ClearLedger does NOT directly copy BioTx.ai UI
+- It only adopts:
   - overall visual direction
   - typography feel
   - spacing philosophy
-  - premium AI-product aesthetic
-  - clean data-centric layouts
-  - modern glass/minimal styling principles
+  - premium AI aesthetic
+  - clean data-centric interfaces
+  - modern glass/minimal principles
 
-The design language is reinterpreted and adapted for financial data workflows.
+The design language is reinterpreted and adapted for financial workflows.
 
-BioTx.ai operates in the Big Data + Medicine space.
-ClearLedger operates in Financial Data Processing + Accounting Automation.
+BioTx.ai operates in big data and healthcare.
+ClearLedger operates in financial data processing and automation.
 
-The industries are adjacent in terms of:
-- trust-sensitive workflows
-- data-heavy operations
-- AI-assisted processing
+Shared principles:
+- trustworthy interfaces
+- large-scale data handling
+- AI-assisted information processing
 
-But they are NOT the same product category.
+But they belong to different domains.
 
 ---
 
 ## 3. Visual Identity
 
-### Brand Personality
+### Brand Character
 
 ClearLedger should visually communicate:
 - trust
 - clarity
 - speed
-- precision
+- accuracy
 - automation
 - confidence
 
-The UI should feel like:
-> “A calm financial workspace powered by intelligent automation.”
+The interface should feel like:
+> “A calm financial workspace powered by intelligent automation”
 
 ---
 
@@ -81,39 +82,51 @@ The UI should feel like:
 
 ### Primary Background
 
-[ TO BE FILLED ]
+#ffffff
 
 ### Secondary Background
 
-[ TO BE FILLED ]
+#262626
 
 ### Primary Accent
 
-[ TO BE FILLED ]
+#257ba0
 
 ### Secondary Accent
 
-[ TO BE FILLED ]
+#null
 
 ### Success Color
 
-[ TO BE FILLED ]
+#2a9f6a
 
 ### Warning Color
 
-[ TO BE FILLED ]
+#e7ad22
 
-### Danger Color
+### Error Color
 
-[ TO BE FILLED ]
+#f15f5c
 
-### Text Primary
+### Primary Text
 
-[ TO BE FILLED ]
+#122b3a
 
-### Text Secondary
+### Secondary Text
 
-[ TO BE FILLED ]
+#257ba0
+
+### Tertiary Text
+
+#252525
+
+### Paragraph Text
+
+#676767
+
+### Text on Accent
+
+#ffffff
 
 ---
 
@@ -121,54 +134,52 @@ The UI should feel like:
 
 ### Typography Direction
 
-The typography should feel:
+Typography should feel:
 - modern
 - highly readable
 - premium
 - technical but not cold
 
-Potential font directions:
+Possible options:
 - Inter
 - Geist
 - Satoshi
 - General Sans
 - SF Pro
 
-Final selection:
+Final choice:
 
-[ TO BE FILLED ]
+Arial, Sans-Serif
 
 ---
 
 ## 6. UI Style
 
-### General Direction
+### Overall Concept
 
 - rounded corners
 - soft shadows
 - layered surfaces
-- subtle glass effects
-- strong spacing consistency
+- strict spacing system
 - minimal visual noise
-- large whitespace areas
-- restrained animations
 
-The interface should feel “expensive but quiet.”
+The interface should feel:
+> “expensive, but quiet”
 
 ---
 
 ## 7. Layout Principles
 
-### Layout Rules
+### Interface Structure Rules
 
 - avoid clutter
-- avoid deeply nested menus
-- avoid enterprise-style complexity
-- keep navigation shallow
-- focus on one primary action per screen
+- avoid deep navigation nesting
+- avoid enterprise complexity
+- keep navigation flat
+- one primary task per screen
 
-Every page should answer:
-> “What does the user need to do right now?”
+Each page should answer:
+> “What should the user do right now?”
 
 ---
 
@@ -176,13 +187,13 @@ Every page should answer:
 
 ### Core UX Principle
 
-Users should never feel:
+The user should never feel:
 - lost
-- overloaded
+- overwhelmed
 - uncertain about processing status
-- uncertain about validation safety
+- unsure about data correctness
 
-The product should constantly communicate:
+The product must continuously communicate:
 - progress
 - confidence
 - safety
@@ -194,16 +205,16 @@ The product should constantly communicate:
 
 ### 9.1 Landing Page
 
-Purpose:
-- explain value proposition
-- demonstrate workflow
-- collect signups
+Goal:
+- explain value
+- show workflow
+- convert users
 
 Sections:
-- hero section
-- problem/solution block
+- hero block
+- problem / solution
 - upload workflow preview
-- trust/confidence explanation
+- trust & reliability section
 - demo screenshots
 - CTA
 - FAQ
@@ -214,38 +225,38 @@ Sections:
 
 Pages:
 - login
-- signup
-- forgot password
+- registration
+- password recovery
 
-Minimal UI only.
+Minimal UI.
 
 ---
 
 ### 9.3 Dashboard
 
-Purpose:
-- upload files
-- view processing status
-- access exports
+Goal:
+- file upload
+- processing status visibility
+- export access
 
 Components:
 - upload zone
-- recent processing history
-- processing queue
-- export actions
+- processing history
+- job queue
+- export section
 
 ---
 
 ### 9.4 Processing Screen
 
-Purpose:
-- show live processing progress
-- communicate confidence and validation
+Goal:
+- show processing progress
+- build system trust
 
 Components:
 - progress indicator
 - file list
-- validation steps
+- validation stages
 - detected issues count
 - confidence summary
 
@@ -253,51 +264,51 @@ Components:
 
 ### 9.5 Review Screen
 
-Purpose:
-- review problematic rows only
+Goal:
+- review only problematic rows
 
 Components:
-- flagged rows table
-- original vs cleaned value
+- problematic rows table
+- original vs cleaned values
 - confidence indicators
-- accept/fix actions
+- accept / fix actions
 
 ---
 
-### 9.6 Export Screen
+### 9.6 Export
 
-Purpose:
-- download final files
+Goal:
+- download final outputs
 
-Export Types:
+Formats:
 - CSV
 - XLSX
-- future QuickBooks/Xero formats
+- future QuickBooks / Xero integration
 
 ---
 
-## 10. Motion & Animation
+## 10. Animations & Motion
 
 Animations should be:
-- subtle
+- soft
 - fast
 - calm
 - informative
 
 Avoid:
-- dramatic motion
+- dramatic effects
 - excessive parallax
 - distracting transitions
 
-Recommended usage:
-- upload progress
+Used for:
+- loading progress
 - validation progress
 - hover states
 - processing feedback
 
 ---
 
-## 11. Iconography
+## 11. Icons
 
 Style:
 - minimal
@@ -305,11 +316,11 @@ Style:
 - modern
 - consistent stroke width
 
-Potential libraries:
+Possible libraries:
 - Lucide
 - Heroicons
 
-Final selection:
+Final choice:
 
 [ TO BE FILLED ]
 
@@ -317,31 +328,35 @@ Final selection:
 
 ## 12. Design References
 
-### Reference Images
+### Visual References
 
-[ INSERT REFERENCES HERE ]
+![alt text](Proto01-1.webp)
+![alt text](Proto02-1.webp)
+![alt text](Proto03-1.webp)
+![alt text](Proto04-1.webp)
+![alt text](Proto05-1.webp)
+![alt text](Proto06-1.webp)
 
 ---
 
 ## 13. Design Goals
 
-The product should make users feel:
+The product should evoke:
 
-- “This saves me hours.”
-- “I can trust this output.”
-- “This looks professional.”
-- “This is simpler than my current workflow.”
+- “This saves me hours of work”
+- “I can trust this data”
+- “This looks professional”
+- “This is simpler than my current workflow”
 
 ---
 
-## 14. Design Anti-Goals
+## 14. Anti-Design Goals
 
 The product should NOT feel:
 
 - experimental
-- playful
-- overloaded
-- crypto-inspired
-- corporate-enterprise heavy
-- like a generic admin dashboard
-
+- playful / gamified
+- cluttered
+- crypto-styled
+- enterprise-heavy
+- generic admin dashboard
